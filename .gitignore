@@ -1,0 +1,85 @@
+# ---- Build & Output Directories ----
+/bin/
+/lib/
+/build/
+/obj/
+/out/
+
+# ---- Compiled Object Files ----
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+
+# ---- Static / Dynamic Libraries ----
+*.lib
+*.lo
+*.lai
+*.la
+
+# ---- Catch2 or Test Binaries ----
+test_*
+*.log
+
+# ---- Temporary & Cache Files ----
+*.tmp
+*.swp
+*.swo
+*.bak
+*.old
+
+# ---- System Specific ----
+.DS_Store
+Thumbs.db
+
+# ---- Editor / IDE Specific ----
+.vscode/
+.idea/
+.clangd/
+.clang-tidy
+.clang-format
+
+# ---- Generated Archives ----
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# ---- Dependency / Environment Files ----
+.env
+.env.*
+.cache/
+*.pyc
+__pycache__/
+
+# ---- Make / CMake Intermediate Files ----
+Makefile.in
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+*.ninja
+*.ninja_deps
+*.ninja_log
+
+# ---- Documentation Build Outputs ----
+/docs/_build/
+/docs/html/
+/docs/latex/
+
+# ---- Unit Test Coverage (if enabled) ----
+*.gcda
+*.gcno
+*.gcov
+coverage/
+lcov-report/
+
+# ---- Backup Files ----
+*~
+# Autosave by some text editors
+*.autosave
